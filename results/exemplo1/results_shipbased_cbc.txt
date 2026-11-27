@@ -1,0 +1,172 @@
+
+▶ Problem loading
+
+  Problem: modelo batalha naval baseado em navio
+  |Rows| = 169   |Cols| = 848   |NZ| = 9922
+  Variables: 848 binary, 0 integer, 0 continuous
+
+  Coefficient ranges:
+    Matrix  ∈ [1, 5]   κ ≈ 5
+    Cost    ∈ [-, -]   κ ≈ -
+    Bounds  ∈ [1, 1]   κ ≈ 1
+    RHS     ∈ [1, 7]   κ ≈ 7
+
+✔ Problem loaded — 169 rows, 848 cols, 9922 NZ, 848 integer
+
+▶ Non-default parameters
+
+  allowableGap  1e-12 → 1e-10
+  ratioGap  0 → 0.0001
+  lpTimeFreq  5 → 0
+
+▶ Root LP relaxation
+
+  Bound tightening: 604 bounds tightened (604 fixed) in 0.000 s.
+  Clique strengthening: no changes (0.00s)
+  Coefficient strengthening: no changes (0.00s)
+  Row reductions: 37 rows removed (37 all-fixed, 0 duplicate, 0 parallel), 0 row bounds tightened (0.00s)
+  LP auto: recommended dual_pesteep_psi1_pertv61
+
+▶ Preprocessing
+
+   Pass   Fixed Tightened Strengthened  Subst Time(s)
+  ───── ─────── ───────── ──────────── ────── ───────
+      1      78         0           44      0   0.020
+      2      10         0           19      0   0.026
+      3       6         0           17      0   0.031
+      4       0         0            6      0   0.035
+      5       0         0           28      0   0.041
+      6       0         0           24      0   0.046
+      7       0         0           17      0   0.052
+      8       0         0           14      0   0.057
+      9       0         0           13      0   0.062
+     10       0         0           10      0   0.068
+     11       0         0            8      0   0.073
+     12       0         0            5      0   0.078
+
+  Processed model: 76 rows, 150 cols, 1178 NZ
+                   150 integer (150 binary)
+
+  SOS2: 1 sets found (128 members) — not used (1173 overlaps, 848 integer vars; too much overlap)
+  Conflict graph: built in 0.00s, density 4.994%
+  Clique strengthening: extended 4, dominated 8
+
+✔ Preprocessing complete — Time: 0.072s
+
+▶ Root node heuristics
+
+▶ Feasibility pump (0 fractional, suminf 0)
+
+  Round   Pass   Fractional       Suminf Status                BestSol  Time(s)
+  ───── ────── ──────────── ──────────── ────────────── ────────────── ────────
+
+✔ Feasibility pump — best 0 in 0.001s (1 round, 0 passes)
+
+✔ Root node heuristics — best 0 in 0.001s
+
+✔ Optimal — Obj: 0   Bound: 0   Gap: 0.00%   Nodes: 0   Iters: 0   Time: 0.080s
+  Strong branching: 0 calls, 0 iters, 0 nodes fathomed, 0 vars fixed
+  Max depth: 0   Vars fixed on cost: 0   Fathoming: 0 times, 0 nodes, 0 iters
+
+▶ Postprocessing
+
+✔ Postprocessing complete — Time: 0.00262s
+
+Result - Optimal solution found (within gap tolerance)
+Objective value:                0
+Lower bound:                    0
+Gap:                            -nan
+Enumerated nodes:               0
+Total iterations:               0
+Time (B&C, Wallclock seconds):  0.0844328
+Total time (Wallclock seconds): 0.084816   (CPU seconds):             0.078353
+
+▶ Problem loading
+
+  Problem: modelo batalha naval baseado em navio
+  |Rows| = 169   |Cols| = 848   |NZ| = 9922
+  Variables: 848 binary, 0 integer, 0 continuous
+
+  Coefficient ranges:
+    Matrix  ∈ [1, 5]   κ ≈ 5
+    Cost    ∈ [1, 1]   κ ≈ 1
+    Bounds  ∈ [1, 1]   κ ≈ 1
+    RHS     ∈ [1, 7]   κ ≈ 7
+
+✔ Problem loaded — 169 rows, 848 cols, 9922 NZ, 848 integer
+
+▶ Non-default parameters
+
+  allowableGap  1e-12 → 1e-10
+  ratioGap  0 → 0.0001
+  lpTimeFreq  5 → 0
+
+▶ Root LP relaxation
+
+  Bound tightening: 604 bounds tightened (604 fixed) in 0.000 s.
+  Clique strengthening: no changes (0.00s)
+  Coefficient strengthening: no changes (0.00s)
+  Row reductions: 37 rows removed (37 all-fixed, 0 duplicate, 0 parallel), 0 row bounds tightened (0.00s)
+  LP auto: recommended dual_pesteep_psi1_pertv61
+
+▶ Preprocessing
+
+   Pass   Fixed Tightened Strengthened  Subst Time(s)
+  ───── ─────── ───────── ──────────── ────── ───────
+      1      78         0           43      0   0.017
+      2      10         0           19      0   0.023
+      3       6         0           17      0   0.028
+      4       0         0            6      0   0.033
+      5       0         0           30      0   0.039
+      6       0         0           26      0   0.044
+      7       0         0           19      0   0.050
+      8       0         0           16      0   0.055
+      9       0         0           14      0   0.060
+     10       0         0           11      0   0.065
+     11       0         0            9      0   0.070
+     12       0         0            5      0   0.075
+
+  Processed model: 78 rows, 150 cols, 1197 NZ
+                   150 integer (150 binary)
+
+  SOS2: 1 sets found (128 members) — not used (1173 overlaps, 848 integer vars; too much overlap)
+  Conflict graph: built in 0.00s, density 5.030%
+  Clique strengthening: extended 4, dominated 8
+
+✔ Preprocessing complete — Time: 0.071s
+Cbc0045I MIPStart provided solution with cost -15
+Cbc0012I Integer solution of -15 found by Reduced search after 0 iterations and 0 nodes 0 depth 0 ontree (0.08 seconds)
+
+  ✘ LP relaxation infeasible or too expensive
+
+Cbc0045I Solution of -15 already found by heuristic
+
+▶ Postprocessing
+
+✔ Postprocessing complete — Time: 0.00254s
+
+Result - Optimal solution found
+Objective value:                -15
+Enumerated nodes:               0
+Total iterations:               0
+Time (B&C, Wallclock seconds):  0.0809429
+Total time (Wallclock seconds): 0.081244   (CPU seconds):             0.080237
+OptimizationStatus.OPTIMAL
+< > . . . . . . . .   2
+. . . . . . . . o .   1
+. . < > . . . . . .   2
+. . . . . . . . . .   0
+. . . . . . o . . o   2
+. . . . . . . . . .   0
+< > . < # # # > . .   7
+. . . . . . . . . ^   1
+< # # > . o . . . #   6
+. . . . . . . . . v   1
+. . . . ^ . . o . .   2
+. . . . # . . . . ^   2
+< # > . # . . . . #   5
+. . . . v . . . . v   2
+. . . . . . < > . .   2
+4 4 3 3 5 2 3 3 1 7
+Valor ótimo: -15.0
+Solução única

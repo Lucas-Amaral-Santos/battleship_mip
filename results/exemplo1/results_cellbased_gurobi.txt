@@ -1,0 +1,64 @@
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2883735
+Academic license 2883735 - for non-commercial use only - registered to am___@id.uff.br
+Set parameter NodeLimit to value 1073741824
+Set parameter SolutionLimit to value 1073741824
+Set parameter IntFeasTol to value 1e-06
+Set parameter FeasibilityTol to value 1e-06
+Set parameter OptimalityTol to value 1e-06
+Set parameter Method to value 3
+Set parameter Seed to value 0
+Set parameter PoolSolutions to value 10
+Set parameter MIPGap to value 0.0001
+Set parameter MIPGapAbs to value 1e-10
+Gurobi Optimizer version 14.0.0 build v14.0.0rc1 (linux64 - "Ubuntu 26.04.1 LTS")
+
+CPU model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Non-default parameters:
+NodeLimit  1073741824
+SolutionLimit  1073741824
+IntFeasTol  1e-06
+Method  3
+
+Academic license 2883735 - for non-commercial use only - registered to am___@id.uff.br
+Optimize a model with 3220 rows, 1800 columns and 17387 nonzeros (Min)
+Model fingerprint: 0xfe777f7d
+Model has 0 linear objective coefficients
+Variable types: 0 continuous, 1800 integer (1800 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 5e+00]
+  Objective range  [0e+00, 0e+00]
+  Bounds range     [1e+00, 1e+00]
+  RHS range        [1e+00, 7e+00]
+
+Presolve removed 3220 rows and 1800 columns
+Presolve time: 0.03s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.03 seconds (0.02 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+OptimizationStatus.OPTIMAL
+< > . . . . . . . .    2
+. . . . . . . . o .    1
+. . < > . . . . . .    2
+. . . . . . . . . .    0
+. . . . . . o . . o    2
+. . . . . . . . . .    0
+< > . < # # # > . .    7
+. . . . . . . . . ^    1
+< # # > . o . . . #    6
+. . . . . . . . . v    1
+. . . . ^ . . o . .    2
+. . . . # . . . . ^    2
+< # > . # . . . . #    5
+. . . . v . . . . v    2
+. . . . . . < > . .    2
+4 4 3 3 5 2 3 3 1 7

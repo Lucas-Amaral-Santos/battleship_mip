@@ -24,3 +24,13 @@ Solving the Battleship puzzle as an integer programming problem
 
 --- requirements.py
 
+[Instâncias]
+
+
+As 2 instâncias dadas pelo artigo estão no arquivos inst1.py e inst2.py.
+
+[Results]
+
+Resultados obtidos a partir da execução.
+
+

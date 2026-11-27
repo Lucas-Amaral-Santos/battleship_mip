@@ -15,6 +15,7 @@ SHIP-BASED MODEL
 """
 
 from mip import Model, xsum, minimize, maximize, BINARY, INTEGER
+from inst2 import clues, S, I, J, R, C
 
 """======================================================================
                 DADOS DO PROBLEMA
@@ -23,38 +24,12 @@ from mip import Model, xsum, minimize, maximize, BINARY, INTEGER
 """
 Conjunto de grids que coontém UM navio de tamanho l
 """
-""" -------------------------------------------------------------------------
-                   Instância 1
- -------------------------------------------------------------------------"""
-
-"""
-# O tamanho do tabuleiro é 15x10
-# Número de linhas I = 15
-# Número de colunas J = 10 """
-I, J = 15, 10
-
-"""
- Cada um tem a soma de linha e coluna, respectivamente, que indica 
- quantos navios estão presentes em cada linha e coluna. """
-R = [2, 1, 2, 0, 2, 0, 7, 1, 6, 1, 2, 2, 5, 2, 2]
-C = [4, 4, 3, 3, 5, 2, 3, 3, 1, 7]
-
-
 
 grid = [[None for j in range(J)] for i in range(I)]
-grid[0][4] = 0
-grid[0][8] = 0
-grid[2][3] = 2
-grid[4][1] = 0
-grid[4][6] = 6
-grid[4][8] = 0
-grid[6][9] = 0
-grid[8][4] = 0
-grid[8][7] = 0
-grid[8][9] = 5
-grid[10][1] = 0
-grid[12][7] = 0
-grid[14][7] = 2
+for i, linha in clues.items():
+    for j, tipo in linha.items():
+        grid[i][j] = tipo
+
 
 """
 Tipos de células:
@@ -67,16 +42,6 @@ Tipos de células:
   o    -> 6
 """
 k = [0, 1, 2, 3, 4, 5, 6]
-
-"""
-Número de cada navio  
-  índice 0: submarine -> 5
-  índice 1: destroyer -> 4
-  índice 2: cruiser -> 3
-  índice 3: battleship -> 2
-  índice 4: carrier -> 1
-"""
-S = [i for i in reversed(range(1, 6))]
 
 
 """
@@ -148,7 +113,7 @@ for g in range(N):
 
 
 
-model = Model("modelo batalha naval baseado em navio")
+model = Model("modelo batalha naval baseado em navio", solver_name='GRB')
 
 """
 Adicionar as variáveis ao modelo

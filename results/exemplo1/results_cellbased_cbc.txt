@@ -1,0 +1,115 @@
+
+▶ Problem loading
+
+  Problem: modelo batalha naval baseado em células
+  |Rows| = 3220   |Cols| = 1800   |NZ| = 17387
+  Variables: 1800 binary, 0 integer, 0 continuous
+
+  Coefficient ranges:
+    Matrix  ∈ [1, 5]   κ ≈ 5
+    Cost    ∈ [-, -]   κ ≈ -
+    Bounds  ∈ [1, 1]   κ ≈ 1
+    RHS     ∈ [1, 7]   κ ≈ 7
+
+✔ Problem loaded — 3220 rows, 1800 cols, 17387 NZ, 1800 integer
+
+▶ Non-default parameters
+
+  allowableGap  1e-12 → 1e-10
+  ratioGap  0 → 0.0001
+  lpTimeFreq  5 → 0
+
+▶ Root LP relaxation
+
+  Bound tightening: 605 bounds tightened (605 fixed) in 0.001 s.
+  Clique strengthening: 191 extended, 357 dominated (0.01s)
+  Coefficient strengthening: 13 coefficients on 13 rows (0.00s)
+  Row reductions: 820 rows removed (820 all-fixed, 0 duplicate, 0 parallel), 0 row bounds tightened (0.00s)
+  LP auto: recommended primal_idiot10
+
+▶ Preprocessing
+
+   Pass   Fixed Tightened Strengthened  Subst Time(s)
+  ───── ─────── ───────── ──────────── ────── ───────
+      1     362         0          299     26   0.110
+      2      24         0          134      0   0.129
+      3       8         0           94      0   0.148
+      4       3         0           56      0   0.167
+      5       1         0           39      0   0.185
+      6       0         0           21      0   0.204
+      7       3         0          281     32   0.232
+      8       0         0          227      0   0.247
+      9       1         0          211      0   0.267
+     10       0         0          151      0   0.281
+     11       1         0          109      0   0.303
+     12       0         0           75      0   0.318
+     13       0         0           59      0   0.336
+     14       0         0           44      0   0.354
+     15       0         0           23      0   0.373
+     16       0         0           14      0   0.391
+     17       0         0            7      0   0.409
+
+  Processed model: 522 rows, 280 cols, 3936 NZ
+                   280 integer (279 binary)
+
+  SOS2: 107 sets found (892 members) — not used (2614 overlaps, 1800 integer vars; too much overlap)
+  Conflict graph: built in 0.01s, density 2.356%
+  Clique strengthening: extended 1, dominated 4
+
+✔ Preprocessing complete — Time: 0.339s
+
+▶ Root node heuristics
+
+▶ Feasibility pump (53 fractional, suminf 17.52)
+
+  Round   Pass   Fractional       Suminf Status                BestSol  Time(s)
+  ───── ────── ──────────── ──────────── ────────────── ────────────── ────────
+      1      1            5       2.0000 converging                       0.425
+      1      2            5       2.0000 not converging                   0.426
+      1      3            5       2.0000 not converging                   0.427
+      1      4            7       2.4000 oscillating                      0.431
+      1      5            9       3.1667 oscillating                      0.437
+      1      6            7       2.6667 oscillating                      0.442
+      1      7            7       2.6667 oscillating                      0.445
+      1      8           11       3.6667 oscillating                      0.450
+      1      9           10       3.6667 oscillating                      0.455
+      1     10           10       3.6667 oscillating                      0.456
+      1     50            2       0.4000                                  0.602
+
+✔ Feasibility pump — best 0 in 0.189s (1 round, 50 passes)
+
+✔ Root node heuristics — best 0 in 0.189s
+
+✔ Optimal — Obj: 0   Bound: 0   Gap: 0.00%   Nodes: 0   Iters: 0   Time: 0.600s
+  Strong branching: 0 calls, 0 iters, 0 nodes fathomed, 0 vars fixed
+  Max depth: 0   Vars fixed on cost: 0   Fathoming: 0 times, 0 nodes, 0 iters
+
+▶ Postprocessing
+
+✔ Postprocessing complete — Time: 0.00622s
+
+Result - Optimal solution found (within gap tolerance)
+Objective value:                0
+Lower bound:                    0
+Gap:                            -nan
+Enumerated nodes:               0
+Total iterations:               0
+Time (B&C, Wallclock seconds):  0.610588
+Total time (Wallclock seconds): 0.61107   (CPU seconds):             0.65151
+OptimizationStatus.OPTIMAL
+< > . . . . . . . .    2
+. . . . . . . . o .    1
+. . < > . . . . . .    2
+. . . . . . . . . .    0
+. . . . . . o . . o    2
+. . . . . . . . . .    0
+< > . < # # # > . .    7
+. . . . . . . . . ^    1
+< # # > . o . . . #    6
+. . . . . . . . . v    1
+. . . . ^ . . o . .    2
+. . . . # . . . . ^    2
+< # > . # . . . . #    5
+. . . . v . . . . v    2
+. . . . . . < > . .    2
+4 4 3 3 5 2 3 3 1 7
