@@ -272,8 +272,6 @@ for i in range(I):
     for j in range(J):
         model += xsum(s[i][j][l] for l in range(1, 5)) == x[i][j][1] + x[i][j][3]
 
-from checa_solucao import checa
-checa(model, x, s, I, J)
 
 status = model.optimize()
 print(status)
